@@ -1,8 +1,3 @@
-# My Library Book Organiser (ACP starter, DSCM2L1). Python 3 standard library only.
-# Run it in Google Colab (one cell) or as library_organiser.py. It runs now; do TODO 1 to TODO 4 in order.
-# Lines marked (given) are done for you.
-
-# (given) A: the books on the class library shelf today.
 books = ["Matilda", "The Jungle Book", "Charlotte's Web", "Holes"]
 
 # TODO 1: add "Wonder" to the end of books, then remove

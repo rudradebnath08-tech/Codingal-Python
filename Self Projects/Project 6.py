@@ -1,8 +1,3 @@
-# My School Subject Planner (ACP starter, DSCM2L2). Python 3 standard library only.
-# Run it in Google Colab (one cell) or as subject_planner.py. It runs now; do TODO 1 to TODO 4 in order.
-# Lines marked (given) are done for you. Sets are printed with sorted() so the order never changes.
-
-# (given) A: a fixed student card: (name, grade, section). It must not change.
 card = ("Maya", 9, "B")
 
 # TODO 1: print the name (index 0) and the grade and section together as a slice.

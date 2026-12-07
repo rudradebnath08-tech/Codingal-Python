@@ -1,36 +1,12 @@
-# ================================
-# PERSONAL BIO FORM
-# ================================
-# Topics:
-# What is Tkinter? | Creating a Tkinter Window
-# Label and Button Widgets
-# Entry, Text, and Frame Widgets
-# Tkinter Grid
- 
 from tkinter import *
- 
-# ------------------------------------------------
-# PART 1 - CREATE A TKINTER WINDOW
-# ------------------------------------------------
- 
 window = Tk()
 window.title("Personal Bio Form")
 window.geometry("450x450")
 window.config(bg="lavender")
- 
- 
-# ------------------------------------------------
-# PART 2 - CREATE A FRAME
-# ------------------------------------------------
- 
+
 form_frame = Frame(window, bg="white", padx=20, pady=20)
 form_frame.grid(row=0, column=0, padx=30, pady=30)
- 
- 
-# ------------------------------------------------
-# PART 3 - ADD LABEL WIDGETS
-# ------------------------------------------------
- 
+
 title_label = Label(
     form_frame,
     text="Personal Bio Form",
@@ -54,10 +30,6 @@ about_label = Label(form_frame, text="About Me:", bg="white", font=("Arial", 11)
 about_label.grid(row=4, column=0, sticky="nw", pady=5)
  
  
-# ------------------------------------------------
-# PART 4 - ADD ENTRY AND TEXT WIDGETS
-# ------------------------------------------------
- 
 name_entry = Entry(form_frame, width=30)
 name_entry.grid(row=1, column=1, pady=5)
  
@@ -69,12 +41,7 @@ hobby_entry.grid(row=3, column=1, pady=5)
  
 about_text = Text(form_frame, width=23, height=5)
 about_text.grid(row=4, column=1, pady=5)
- 
- 
-# ------------------------------------------------
-# PART 5 - BUTTON FUNCTION
-# ------------------------------------------------
- 
+
 def show_bio():
     name = name_entry.get()
     age = age_entry.get()
@@ -86,12 +53,7 @@ def show_bio():
              "Age: " + age + ""
              "Hobby: " + hobby + ""
              "About: " + about
-    )
- 
- 
-# ------------------------------------------------
-# PART 6 - ADD BUTTON WIDGET
-# ------------------------------------------------
+    )  
  
 submit_button = Button(
     form_frame,
@@ -102,12 +64,7 @@ submit_button = Button(
     command=show_bio
 )
 submit_button.grid(row=5, column=0, columnspan=2, pady=15)
- 
- 
-# ------------------------------------------------
-# PART 7 - DISPLAY RESULT
-# ------------------------------------------------
- 
+  
 result_label = Label(
     form_frame,
     text="Your bio will appear here.",
@@ -119,10 +76,5 @@ result_label = Label(
     justify="left"
 )
 result_label.grid(row=6, column=0, columnspan=2, pady=10)
- 
- 
-# ------------------------------------------------
-# PART 8 - RUN THE WINDOW
-# ------------------------------------------------
  
 window.mainloop()

@@ -1,23 +1,17 @@
-# ================================
-# MY DAILY MOOD ADVISOR
-# ================================
-
-# PART 1 - USER INPUT
 name = input("Enter your name: ")
 mood = input("How are you feeling today? happy/sad/tired/stressed/excited: ")
 energy = int(input("Enter your energy level from 1 to 10: "))
 
-# PART 2 - THE if STATEMENT
+
 if energy < 3:
     print("Alert: Your energy seems low today. Take some rest if needed.")
 
-# PART 3 - if-else STATEMENT
+
 if energy >= 5:
     print("You have enough energy to do something productive today!")
 else:
     print("Take it slow today and do something relaxing.")
 
-# PART 4 - if-elif-else STATEMENT
 if mood == "happy":
     advice = "Keep spreading your positive energy!"
 elif mood == "sad":
@@ -31,12 +25,12 @@ elif mood == "excited":
 else:
     advice = "Every mood is okay. Take care of yourself today."
 
-# PART 5 - datetime MODULE
+
 import datetime
 
 today = datetime.datetime.now()
 
-# FINAL OUTPUT
+
 print("\n================================")
 print("DAILY MOOD ADVISOR REPORT")
 print("================================")

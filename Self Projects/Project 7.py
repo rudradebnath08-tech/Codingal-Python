@@ -1,8 +1,3 @@
-# Robot Introduction (ACP starter, DSCM2L3). Python 3 standard library only.
-# Run it in Google Colab (one cell) or as robot_introduction.py. It runs now; do TODO 1 to TODO 4 in order.
-# Lines marked (given) are done for you.
-
-
 class Robot:
     maker = "Bright Bots"                    # (given) A: class variable, the same for every robot
 

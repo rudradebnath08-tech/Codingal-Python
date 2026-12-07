@@ -1,8 +1,3 @@
-# ================================
-# SMART NOTES ORGANIZER
-# ================================
-
-# ---------- SETUP (given to you) ----------
 sample_notes = [
     "IMPORTANT: Complete Python homework\n",
     "TODO: Revise file handling concepts\n",

@@ -1,21 +1,8 @@
-# ================================
-# STUDY NOTES ORGANIZER
-# ================================
-# Topics:
-# with open() as f | split()
-# os.path.exists() | os.remove()
-# File Merge
- 
 import os
  
 print("================================")
 print("STUDY NOTES ORGANIZER")
 print("================================")
- 
- 
-# ------------------------------------------------
-# SETUP - CREATE SAMPLE NOTES FILES
-# ------------------------------------------------
  
 science_notes = [
     "Plants need sunlight and water",
@@ -38,20 +25,11 @@ with open("maths-notes.txt", "w") as f:
 print("Sample notes files created successfully.")
  
  
-# ------------------------------------------------
-# PART 1 - READ FILE USING with open() as f
-# ------------------------------------------------
- 
 print("PART 1: Science Notes")
  
 with open("science-notes.txt", "r") as f:
     for line in f:
         print(line.strip())
- 
- 
-# ------------------------------------------------
-# PART 2 - USE split() TO COUNT WORDS
-# ------------------------------------------------
  
 print("PART 2: Word Count in Maths Notes")
  
@@ -60,11 +38,7 @@ with open("maths-notes.txt", "r") as f:
         words = line.split()
         print(len(words), "words ->", line.strip())
  
- 
-# ------------------------------------------------
-# PART 3 - CHECK IF MERGED FILE EXISTS
-# ------------------------------------------------
- 
+
 merged_file = "all-study-notes.txt"
  
 print("PART 3: Checking Merged File")
@@ -73,12 +47,8 @@ if os.path.exists(merged_file):
     print(merged_file, "already exists.")
 else:
     print(merged_file, "does not exist yet.")
- 
- 
-# ------------------------------------------------
-# PART 4 - REMOVE OLD MERGED FILE IF IT EXISTS
-# ------------------------------------------------
- 
+
+
 print("PART 4: Remove Old File")
  
 if os.path.exists(merged_file):
@@ -86,12 +56,7 @@ if os.path.exists(merged_file):
     print("Old merged file removed.")
 else:
     print("No old merged file to remove.")
- 
- 
-# ------------------------------------------------
-# PART 5 - MERGE TWO FILES INTO ONE
-# ------------------------------------------------
- 
+
 print("PART 5: Merging Files")
  
 with open(merged_file, "w") as output:
@@ -105,12 +70,7 @@ with open(merged_file, "w") as output:
     with open("maths-notes.txt", "r") as maths:
         output.write(maths.read())
  
-print("Science and Maths notes merged successfully.")
- 
- 
-# ------------------------------------------------
-# PART 6 - DISPLAY MERGED FILE
-# ------------------------------------------------
+print("Science and Maths notes merged successfully.") 
  
 print("Merged Study Notes:")
  
@@ -119,7 +79,7 @@ with open(merged_file, "r") as f:
         print(line.strip())
  
  
-# FINAL SUMMARY
+
  
 print("================================")
 print("STUDY NOTES ORGANIZER SUMMARY")

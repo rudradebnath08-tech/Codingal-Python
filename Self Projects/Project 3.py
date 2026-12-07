@@ -1,4 +1,3 @@
-# Armstrong Number Checker
 print("===== ARMSTRONG NUMBER CHECKER =====")
 
 # TODO 1: Ask for a number with input() and save it in number.

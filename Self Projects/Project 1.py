@@ -1,14 +1,8 @@
-# ================================
-# MY TRAVEL TICKET COUNTER
-# ================================
- 
-# PART 1 - TYPES OF DATA
- 
-passenger_name = "Aarav"        # str - text
-destination = "Goa"             # str - text
-ticket_price = 850.50           # float - decimal number
-number_of_tickets = 3           # int - whole number
-is_available = True             # bool - True or False
+passenger_name = "Aarav"    
+destination = "Goa"             
+ticket_price = 850.50           
+number_of_tickets = 3       
+is_available = True        
  
 print("Passenger Name:", passenger_name)
 print("Destination:", destination)
@@ -22,7 +16,6 @@ print(type(ticket_price))
 print(type(number_of_tickets))
 print(type(is_available))
  
-# PART 2 - ARITHMETIC OPERATORS
  
 total_cost = ticket_price * number_of_tickets
 discount = 100
@@ -36,14 +29,14 @@ print("Double Ticket Price: Rs", ticket_price * 2)
 print("Ticket Price After Rs50 Increase: Rs", ticket_price + 50)
 print("Half Ticket Price: Rs", ticket_price / 2)
  
-# PART 3 - COMPARISON OPERATORS
+
  
 print("\nIs ticket price under Rs1000?", ticket_price < 1000)
 print("Are more than 2 tickets booked?", number_of_tickets > 2)
 print("Is destination Goa?", destination == "Goa")
 print("Is final cost more than Rs2000?", final_cost > 2000)
  
-# PART 4 - STRING OPERATIONS
+
  
 travel_message = passenger_name + " is travelling to " + destination + "."
 print("\nTravel Message:", travel_message)
@@ -53,7 +46,7 @@ print("Passenger name in lowercase:", passenger_name.lower())
 print("First letter of destination:", destination[0])
 print("Length of passenger name:", len(passenger_name))
  
-# PART 5 - SWAPPING VALUES
+
  
 morning_ticket_price = 700
 evening_ticket_price = 900
@@ -68,7 +61,7 @@ print("\nAfter Swapping:")
 print("Morning Ticket Price: Rs", morning_ticket_price)
 print("Evening Ticket Price: Rs", evening_ticket_price)
  
-# FINAL SUMMARY
+
  
 print("\n================================")
 print("TRAVEL TICKET SUMMARY")
